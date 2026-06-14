@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+tiktoken
+python-dotenv
+transformers
+torch
+accelerate
+openai-whisper
+moviepy
+pymupdf4llm
+llama-cpp-python
